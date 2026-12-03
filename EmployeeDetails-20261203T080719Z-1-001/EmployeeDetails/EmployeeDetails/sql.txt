@@ -1,0 +1,9 @@
+CREATE TABLE Games (
+    GameId        INT IDENTITY(1,1) PRIMARY KEY,
+    Title         NVARCHAR(150) NOT NULL,
+    Genre         NVARCHAR(50)  NOT NULL,
+    Platform      NVARCHAR(50)  NOT NULL,
+    Price         DECIMAL(10,2) NOT NULL,
+    StockQuantity INT           NOT NULL,
+    ReleaseYear   INT           NOT NULL
+);
